@@ -1,6 +1,7 @@
 import cv2 
 import numpy as np 
 import pytesseract 
+pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe' 
  
 MIN_AREA = 600 
 AR_MIN, AR_MAX = 2.0, 8.0 
